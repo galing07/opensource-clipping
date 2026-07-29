@@ -1,22 +1,42 @@
-yt-dlp
-faster-whisper
-google-genai
+# ========= Core =========
+numpy==2.0.2
+pandas==2.2.2
+
+# ========= AI =========
+torch
+torchaudio
+
+faster-whisper==1.2.1
+ctranslate2==4.8.1
+
+# Gunakan pyannote 3.x agar tidak menarik dependency terbaru
+pyannote.audio==3.3.2
+
+# ========= Vision =========
 mediapipe
 opencv-python-headless
 Pillow
-requests
-python-dotenv
+ultralytics==8.4.109
+
+# ========= Google =========
+google-genai
 google-api-python-client
 google-auth
 google-auth-oauthlib
 google-auth-httplib2
-ultralytics
-torch
-torchaudio
+
+# ========= Audio =========
+edge-tts
+
+# ========= Download =========
+yt-dlp
+
+# ========= API =========
 fastapi
 uvicorn
 python-multipart
 pydantic
-edge-tts
-numpy<2.1
-pandas==2.2.2
+
+# ========= Utils =========
+requests
+python-dotenv
